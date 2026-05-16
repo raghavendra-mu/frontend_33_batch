@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let rag=[1,2,"raghavendra","uday",null]
+        let c=rag.length
+        console.log(c)
+        console.log()
+        console.log(rag);
+        console.log(rag[0])
+
+
+        console.log("for loop")
+        for(let i=0;i<=c;i++){
+            console.log(rag[i]);
+        }
+        console.log("for each")
+        rag.forEach(function(raghu){
+            console.log(raghu)
+        })
+        
+        console.log("map")
+        let p=rag.map(function(raghav){
+            //console.log(raghav)
+            return raghav
+        })
+        console.log(p)
+
+        let ragh="em chestunnavu"
+        console.log("for of")
+        for(let i of ragh){
+            console.log(i)
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let raghavendra="abcdefghijklABCDik";
+        console.log(raghavendra);
+        console.log(raghavendra.length)
+        console.log(raghavendra.charAt(3))
+        console.log(raghavendra.toLowerCase())
+        console.log(raghavendra.toUpperCase())
+        console.log(raghavendra.indexOf("e"))
+        console.log(raghavendra.lastIndexOf("i"))
+
+
+        console.log(Math.random())//it will generate the some random numbers
+        console.log(Math.random()*5) //0 to 4.99.... in between
+        console.log(Math.floor(Math.random()*6)+1)// 0 to 5.99.....   i want like //1 2 3 4 5 6
+        console.log(Math.floor(6.7)) // it will give 6(prints first value)
+        console.log(Math.ceil(6.1))// it will increase one value and give
+        console.log(Math.round(6.4))// if the decimal is <5 it will give 6
+        console.log(Math.round(6.5))// if the decimal is >=5 it will give 7
+
+        //otp-4 digits - minimum-1000,maximun-9999
+        console.log(Math.floor(Math.random()*9000) + 1000)
+
+        let newDate=new Date()
+        console.log(newDate)
+
+        console.log(newDate.getFullYear())
+        console.log(newDate.getMonth()+1)
+        console.log(newDate.getDate())
+
+        let year=newDate.getFullYear()
+        let month=newDate.getMonth()+1
+        let date=newDate.getDate()
+
+        console.log(month+"/"+date+"/"+year)
+    </script>
+</body>
+</html>
