@@ -12,6 +12,9 @@
       
     </ul>
     <script>
+      onload=function(){
+        loadstudents()
+      }
       function addstudent() {
         let student = document.getElementById("studentname").value;
         console.log(student);
@@ -38,14 +41,25 @@
       }
       function loadstudents(){
         let student_list=document.getElementById("student_list");
+        student_list.innerHTML=""
         let existingStudent=getStudentStorage()
         console.log(existingStudent);
         existingStudent.forEach(function(i,index){
           console.log(i,index)
           let li=document.createElement("li")
-          li.innerHTML=i
+          li.innerHTML=`${i} <button onclick="deletestudents(${index})">delete</button>`
           student_list.appendChild(li)
         })
+
+      }
+      function deletestudents(index){
+
+        console.log(index);
+        let existingStudent=getStudentStorage()
+        existingStudent.splice(index,1)
+        localStorage.setItem("student",JSON.stringify(existingStudent))
+        loadstudents()
+
       }
     </script>
   </body>
