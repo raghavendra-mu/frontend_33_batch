@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> -->
+  </head>
+  <body>
+    <input type="text" placeholder="enter student name" id="studentname" />
+    <button onclick="addstudent()">add student</button>
+    <ul id="student_list">
+      
+    </ul>
+    <script>
+      function addstudent() {
+        let student = document.getElementById("studentname").value;
+        console.log(student);
+
+        if (student == "") {
+          alert("enter name");
+          return false; //means stoping the next process
+        }
+        let existingStudent = getStudentStorage();
+
+        console.log(existingStudent);
+
+        existingStudent.push(student);
+        console.log(existingStudent);
+
+        localStorage.setItem("student", JSON.stringify(existingStudent));
+
+        loadstudents()
+      }
+      function getStudentStorage() {
+        let student = localStorage.getItem("student");
+        //json.parse converting into array format from string to array
+        return student ? JSON.parse(student) : [];
+      }
+      function loadstudents(){
+        let student_list=document.getElementById("student_list");
+        let existingStudent=getStudentStorage()
+        console.log(existingStudent);
+        existingStudent.forEach(function(i,index){
+          console.log(i,index)
+          let li=document.createElement("li")
+          li.innerHTML=i
+          student_list.appendChild(li)
+        })
+      }
+    </script>
+  </body>
+</html>

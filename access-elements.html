@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<!--
+| Function   | Purpose               | User can type/edit? | Message Display       |
+| ---------- | --------------------- | ------------------- | --------------------- |
+| `alert()`  | Shows only a message  | ❌ No               | Only OK button        |
+| `prompt()` | Takes input from user | ✅ Yes              | Input box + OK/Cancel | -->
+
+</head>
+<body>
+    <button onclick="raghavendra()">
+        Submit
+    </button>
+    <div>
+    <input type="text" placeholder="enter your name" id="raghava">
+    <button onclick="raghav()">login</button>
+    <div id="kwaja">
+        
+    </div>
+    </div>
+     <div id="urike">
+        
+     </div>
+    <script>
+        function raghavendra(){
+        alert("hello raghu")
+        }
+
+
+        function raghav(){
+        let dora=document.getElementById("raghava").value
+        console.log(dora)
+        <!--template literals-->
+        document.getElementById("kwaja").innerText=`${dora} hello `
+        document.getElementById("urike").innerHTML=
+
+                     `<h1 style="color:green">hello ${dora}</h1>`
+        }
+    </script>
+</body>
+</html>
