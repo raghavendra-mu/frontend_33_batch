@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        let b=new Promise((resolve,reject)=>{
+
+            let success=true;
+
+            if(success){ //resolve=>fullfiled
+
+                resolve("data recieved")
+
+            }else{ //reject=>rejected
+                
+                reject("failedddddd")
+            }   
+            
+            
+            //this syntax for resolve
+            //resolve lo a data undhoo automatic adhe data result lo kuda untundhi
+        }).then((reuslt)=>{//for only print the neccasary data
+
+           console.log(result)
+
+        //this syntax for reject
+
+        //same as the resolve
+
+        }).catch((error)=>{
+
+            console.log(error)
+        })
+
+
+
+
+
+
+        // console.log(b)
+    </script>
+</body>
+</html>

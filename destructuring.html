@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let student={
+            name:"raghavandra",
+            age:20,
+            branch:"java"
+       }
+       //Spread Operator:-
+       // It copies all properties from the student object 
+       // into a new object.
+       let raghu={...student}
+       console.log(raghu)
+
+       console.log(student.name);
+       console.log(student.age);
+
+
+       //object destructuring
+       let {name,age,branch}=student
+       console.log(name)
+
+       let mans=[1,2,3,4,5,"p"]
+       let h=[...mans]
+       console.log(h)
+
+       let k=[2,3,4]
+       let l=[3,4,5]
+
+       let u=[45,67,...k,...l]//for merging
+       console.log(u)
+       console.log(mans[1]);
+
+       //array destructuring
+       let [a,b,c,d,e,f]=mans
+       console.log(d)
+
+       //rest operator ...
+       function raghavendra(...raghu){
+        console.log(raghu)
+
+       }
+       raghavendra(2,3,4,5,6)
+
+
+
+
+
+       //
+
+       function add(a,b){
+        return a+b
+       }
+       add(2,3)
+
+
+
+       //arrow function
+       let arrow_function=(a,b)=>{
+        return a+b
+       }
+       console.log(arrow_function(2,3));
+    </script>
+</body>
+</html>

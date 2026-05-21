@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let studentList=[
+        {name:"raghavendra",age:19,branch:"java"},
+        {name:"raghava",age:19,branch:"java"},
+        {name:"raghu",age:19,branch:"java"},
+        {name:"ragha",age:19,branch:"java"},
+        ]
+
+        let a= studentList.map((raghavendra)=>{
+            return raghavendra
+            return raghavendra.name
+            return raghavendra.age
+         })
+         console.log(a)
+
+
+
+         let c=studentList.map((i)=>{
+            return i.age+10
+         })
+         console.log(c)
+
+        let g= studentList.filter((i)=>{
+            if(i.age>18){
+                return i
+            }
+        })
+        console.log(g)
+
+
+
+
+
+        //reduce it is used to convert the multiple values in to single value
+        let y=[2,3,4,5,6]
+
+        let b=y.reduce((accu,curre)=>{
+            return accu+curre
+        },1)
+        console.log(b)
+    </script>
+</body>
+</html>

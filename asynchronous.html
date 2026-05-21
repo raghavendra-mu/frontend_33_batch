@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+        console.log("raghavendraa")
+        //console.log("helloooo")
+
+        setTimeout(()=>{ //it will print the output on the console log after 3 seconds
+            console.log("srujannnn")
+        },3000)
+
+        setInterval(()=>{
+            console.log("raghu")
+        },2000) // every 2seconds ki idhi excute ayidhi
+
+        console.log("ratnaaa")
+  
+        //call back
+
+        function raghavendra(raghau){
+            console.log("raghavendra are you listening")
+            raghau()
+        }
+        raghavendra(()=>{
+            console.log("data processing")
+        })
+        raghavendra(()=>{
+            console.log("charts lo data ni chupinchu")
+        }) 
+        let num=[2,3,4,5,6]
+        let b=num.map((i)=>{
+            return i*2
+        })
+        console.log(b)
+
+ 
+    </script>
+</body>
+</html>
